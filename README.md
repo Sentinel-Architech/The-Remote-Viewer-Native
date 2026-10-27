@@ -37,8 +37,9 @@ these releases is a Founding Member — 100% everything, unlimited.
 ## Principles
 
 - **Native stack only.** No web wrappers, no corporate SDKs.
-- **Zero bloat, zero corporate, zero backdoors.** 100% open-source,
-  minimal dependencies.
+- **Zero bloat, zero corporate, zero backdoors.** minimal dependencies.
+- **Private repository, not open source.** Chosen licence: AGPL-3.0
+  (planned; no LICENSE file added yet).
 - **Everything on-device.** Your data stays on your device.
 - **Encrypted per individual Remote Viewer** — design goal; profile
   encryption is not implemented yet.
