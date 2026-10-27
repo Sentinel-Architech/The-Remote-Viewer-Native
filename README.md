@@ -6,7 +6,7 @@ Everything runs on your device. No cloud, no tracking, no backdoors.
 
 ## Download & install
 
-The app is public. Get it from the
+This repo is private. Only people with access can open the
 [Releases page](https://github.com/Sentinel-Architech/The-Remote-Viewer-Native/releases):
 
 1. Open the latest release (v0.9.6, "TRV v16 — The Sentinel Acts", published
@@ -27,10 +27,10 @@ on a Pixel 7 (GrapheneOS) and a Pixel 6a on launch night, Oct 20, 2026.
 
 ## About this repository
 
-This is the public download home of The Remote Viewer Network.
+This is the download home of The Remote Viewer Network. It is private.
 
 By the founder's rule (Oct 21, 2026), only what is already commonly known
-lives in public. The full source code now lives in a private repository;
+lives in public. This repo and the source repo are now both private;
 this repo carries the releases and this page. Anyone who installs from
 these releases is a Founding Member — 100% everything, unlimited.
 
@@ -47,7 +47,7 @@ these releases is a Founding Member — 100% everything, unlimited.
 
 ## Status
 
-Public. Current release: **v0.9.6 (TRV v16)**. Releases so far: v0.8.0 (v9),
+Private. Current release: **v0.9.6 (TRV v16)**. Releases so far: v0.8.0 (v9),
 v0.9.1 (v11), v0.9.2 (v12), v0.9.6 (v16). Newer work exists in source
 (builds up to v42, Oct 24, 2026) but has **not been released** yet.
 The app was first verified on real devices on launch night, Oct 20, 2026.
