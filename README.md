@@ -9,7 +9,8 @@ Everything runs on your device. No cloud, no tracking, no backdoors.
 The app is public. Get it from the
 [Releases page](https://github.com/Sentinel-Architech/The-Remote-Viewer-Native/releases):
 
-1. Open the latest release and download the APK (current build: TRV-debug-v12.apk).
+1. Open the latest release (v0.9.6, "TRV v16 — The Sentinel Acts", published
+   Oct 21, 2026) and download the APK: TRV-debug-v16.apk.
 2. Tap the downloaded file and install. If the app is already installed, it
    updates in place. If your phone asks, allow installs from your browser or
    Files app.
@@ -39,12 +40,18 @@ these releases is a Founding Member — 100% everything, unlimited.
 - **Zero bloat, zero corporate, zero backdoors.** 100% open-source,
   minimal dependencies.
 - **Everything on-device.** Your data stays on your device.
-- **Encrypted per individual Remote Viewer.**
+- **Encrypted per individual Remote Viewer** — design goal; profile
+  encryption is not implemented yet.
 - **The user retains full ownership.** No human may claim ownership
   because their AI helped create an aspect.
 
 ## Status
 
-Public and shipping. Releases are live (v0.9.2 is the current build) and
-the app runs on real devices — first verified in the field on launch
-night, Oct 20, 2026.
+Public. Current release: **v0.9.6 (TRV v16)**. Releases so far: v0.8.0 (v9),
+v0.9.1 (v11), v0.9.2 (v12), v0.9.6 (v16). Newer work exists in source
+(builds up to v42, Oct 24, 2026) but has **not been released** yet.
+The app was first verified on real devices on launch night, Oct 20, 2026.
+
+Not yet real: on-device AI model, profile encryption, QR, optical air-gap,
+native hardware bindings, and SQLite storage are still stubs. The Solana
+token/governance track is **not deployed**.
