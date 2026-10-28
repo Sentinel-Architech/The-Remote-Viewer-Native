@@ -26,5 +26,5 @@ jobs:
           python-version: "3.12"
       - name: Run semgrep (OSS CLI)
         run: |
-          pip install semgrep==1.99.0
+          pip install "setuptools<81" semgrep==1.140.0
           semgrep scan --config p/security-audit --config p/secrets --error --metrics=off
