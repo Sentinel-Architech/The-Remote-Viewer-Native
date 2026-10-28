@@ -56,3 +56,16 @@ The app was first verified on real devices on launch night, Oct 20, 2026.
 Not yet real: on-device AI model, profile encryption, QR, optical air-gap,
 native hardware bindings, and SQLite storage are still stubs. The Solana
 token/governance track is **not deployed**.
+
+## How it fits together
+
+```mermaid
+flowchart LR
+  Src["The-Remote-Viewer-Native-Source (Rust code, private)"] -->|release workflow| Rel["The-Remote-Viewer-Native (APK releases, private)"]
+  Lib["The-Remote-Viewer-Library (documents, private)"] --> App["TRV app on the phone (local-first)"]
+  Rel --> App
+  Page["trv-page (public web page)"] --> Rel
+  App -. planned .-> Sol["Solana (identity registry; devnet only today)"]
+  Rel -. planned .-> IPFS["IPFS (pinned copies of releases and this page)"]
+```
+Solid lines exist today. Dotted lines are plans, not live yet. Details: `docs/DECENTRALIZATION.md` in The-Remote-Viewer-Native-Source.
