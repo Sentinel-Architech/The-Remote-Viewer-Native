@@ -1,0 +1,30 @@
+name: security-scan
+on:
+  push:
+  pull_request:
+  schedule:
+    - cron: "17 6 * * *"
+permissions:
+  contents: read
+jobs:
+  gitleaks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4.2.2
+        with:
+          fetch-depth: 0
+      - name: Run gitleaks (OSS binary)
+        run: |
+          curl -sSfL https://github.com/gitleaks/gitleaks/releases/download/v8.21.2/gitleaks_8.21.2_linux_x64.tar.gz | tar xz gitleaks
+          ./gitleaks detect --source . --redact --verbose --exit-code 1
+  semgrep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4.2.2
+      - uses: actions/setup-python@v5.3.0
+        with:
+          python-version: "3.12"
+      - name: Run semgrep (OSS CLI)
+        run: |
+          python -m venv /tmp/sg && /tmp/sg/bin/pip install -q semgrep==1.182.1 && export PATH=/tmp/sg/bin:$PATH
+          semgrep scan --config p/security-audit --config p/secrets --error --metrics=off
