@@ -1,3 +1,23 @@
+# ⬇️ DOWNLOAD THE APP — FREE
+
+# [📥 TAP HERE TO DOWNLOAD THE REMOTE VIEWER](https://github.com/Sentinel-Architech/The-Remote-Viewer-Native/releases/latest/download/TRV-debug-v0.9.7.apk)
+
+**The Remote Viewer Network** — a private, local-first app that lives on your phone. Your data stays on your device. No cloud, no tracking.
+
+- **Free.** No charge, ever, to download and install.
+- **No account.** No sign-up, no email, no Google account.
+- **No app store.** The file comes straight from this page to your phone.
+- **Works on Android** phones and tablets (Android 5.0 and up).
+
+### How to install (about a minute)
+
+1. Tap the big download link above. A file (about 34 MB, roughly the size of a short video) will download.
+2. Tap the downloaded file.
+3. Your phone may show a warning — that is normal for any app that does not come from a store. Tap **Install anyway**, or go to **Settings** and turn on **Allow from this source**, then tap the file again.
+4. Tap **Open**. You are in.
+
+---
+
 # The Remote Viewer Network
 
 A sovereign, local-first, zero-trust network — social, communications,
@@ -6,11 +26,11 @@ Everything runs on your device. No cloud, no tracking, no backdoors.
 
 ## Download & install
 
-This repo is private. Only people with access can open the
+This repo is public — anyone can open the
 [Releases page](https://github.com/Sentinel-Architech/The-Remote-Viewer-Native/releases):
 
-1. Open the latest release (v0.9.6, "TRV v16 — The Sentinel Acts", published
-   Oct 21, 2026) and download the APK: TRV-debug-v16.apk.
+1. Open the latest release (v0.9.7, published Nov 17, 2026) and download
+   the APK: TRV-debug-v0.9.7.apk.
 2. Tap the downloaded file and install. If the app is already installed, it
    updates in place. If your phone asks, allow installs from your browser or
    Files app.
@@ -27,18 +47,20 @@ on a Pixel 7 (GrapheneOS) and a Pixel 6a on launch night, Oct 20, 2026.
 
 ## About this repository
 
-This is the download home of The Remote Viewer Network. It is private.
+This is the download home of The Remote Viewer Network. It is public —
+the releases and this page are open to everyone. The source code lives
+in a separate repo, which stays private.
 
-By the founder's rule (Oct 21, 2026), only what is already commonly known
-lives in public. This repo and the source repo are now both private;
-this repo carries the releases and this page. Anyone who installs from
+By the founder's rule, only what is already commonly known
+lives in public. The source repo stays private; this repo — made public
+on Nov 18, 2026 — carries the releases and this page. Anyone who installs from
 these releases is a Founding Member — 100% everything, unlimited.
 
 ## Principles
 
 - **Native stack only.** No web wrappers, no corporate SDKs.
 - **Zero bloat, zero corporate, zero backdoors.** minimal dependencies.
-- **Private repository, not open source.** Chosen licence: AGPL-3.0
+- **Public releases, not open source.** Chosen licence: AGPL-3.0
   (planned; no LICENSE file added yet).
 - **Everything on-device.** Your data stays on your device.
 - **Encrypted per individual Remote Viewer** — design goal; profile
@@ -48,20 +70,20 @@ these releases is a Founding Member — 100% everything, unlimited.
 
 ## Status
 
-Private. Current release: **v0.9.6 (TRV v16)**. Releases so far: v0.8.0 (v9),
-v0.9.1 (v11), v0.9.2 (v12), v0.9.6 (v16). Newer work exists in source
-(builds up to v42, Oct 24, 2026) but has **not been released** yet.
+Public. Current release: **v0.9.7**. Releases so far: v0.8.0 (v9),
+v0.9.1 (v11), v0.9.2 (v12), v0.9.6 (v16), v0.9.7.
 The app was first verified on real devices on launch night, Oct 20, 2026.
 
 Not yet real: on-device AI model, profile encryption, QR, optical air-gap,
 native hardware bindings, and SQLite storage are still stubs. The Solana
-token/governance track is **not deployed**.
+identity registry is **live on devnet** (deployed Nov 17, 2026); the
+token/governance track is not deployed.
 
 ## How it fits together
 
 ```mermaid
 flowchart LR
-  Src["The-Remote-Viewer-Native-Source (Rust code, private)"] -->|release workflow| Rel["The-Remote-Viewer-Native (APK releases, private)"]
+  Src["The-Remote-Viewer-Native-Source (Rust code, private)"] -->|release workflow| Rel["The-Remote-Viewer-Native (APK releases, public)"]
   Lib["The-Remote-Viewer-Library (documents, private)"] --> App["TRV app on the phone (local-first)"]
   Rel --> App
   Page["trv-page (public web page)"] --> Rel
