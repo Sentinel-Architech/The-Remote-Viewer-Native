@@ -1,6 +1,6 @@
 # ⬇️ DOWNLOAD THE APP — FREE
 
-# [📥 TAP HERE TO DOWNLOAD THE REMOTE VIEWER](https://github.com/Sentinel-Architech/The-Remote-Viewer-Native/releases/latest/download/TRV-debug-v0.9.7.apk)
+# [📥 TAP HERE TO DOWNLOAD THE REMOTE VIEWER](https://github.com/Sentinel-Architech/The-Remote-Viewer-Native/releases/latest/download/TRV-latest.apk)
 
 **The Remote Viewer Network** — a private, local-first app that lives on your phone. Your data stays on your device. No cloud, no tracking.
 
