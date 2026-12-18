@@ -67,6 +67,8 @@ these releases is a Founding Member — 100% everything, unlimited.
   encryption is not implemented yet.
 - **The user retains full ownership.** No human may claim ownership
   because their AI helped create an aspect.
+- **Children protected by design.** Suspected child exploitation is
+  reported anonymously to NCMEC and law enforcement by design.
 
 ## Status
 
