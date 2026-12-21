@@ -55,7 +55,11 @@ These terms protect not only this work but every individual Remote
 Viewer. No outside entity may train on, profile, or extract data
 from any Remote Viewer's content, device, or activity through this
 work. A violation against one Remote Viewer is a violation under
-Section 7, counted per viewer affected.
+Section 7, counted per viewer affected. Each independent device
+breached is a separate violation. Any data accessed, any data
+attempted to be accessed, and any data in transit intercepted,
+copied, or observed is a separate violation, counted per device,
+per viewer, and per attempt.
 
 9. TERMINATION
 Any use outside this license ends your permission automatically.
