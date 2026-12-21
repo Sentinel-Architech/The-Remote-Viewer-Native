@@ -41,13 +41,23 @@ author is not liable for any claim or damages arising from its use.
 
 7. PENALTY FOR TRAINING
 Any party that trains on this work in violation of Section 2 owes the
-author a penalty of 100,000 U.S. dollars per work trained on, payable
+author a penalty of 100,000 U.S. dollars per work trained on, per
+model, per pipeline, and per direction of use. Every additional use,
+every parallel use, and every use in any other direction is a
+separate violation and increases the total fine accordingly, payable
 in cryptocurrency directly to the community pool wallet the author
 designates for The Remote Viewer Network community, plus deletion of
 the trained model and every derivative dataset and weight. By using
 this work you accept this penalty as a condition of access.
 
-8. TERMINATION
+8. PROTECTION OF EVERY REMOTE VIEWER
+These terms protect not only this work but every individual Remote
+Viewer. No outside entity may train on, profile, or extract data
+from any Remote Viewer's content, device, or activity through this
+work. A violation against one Remote Viewer is a violation under
+Section 7, counted per viewer affected.
+
+9. TERMINATION
 Any use outside this license ends your permission automatically.
 
 This is a source-available license, not an open-source license. It is
