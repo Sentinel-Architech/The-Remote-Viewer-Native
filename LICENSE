@@ -1,81 +1,77 @@
+Copyright (c) 2026 Sentinel-Architech. All rights reserved save as
+expressly granted herein.
 
-Copyright (c) 2026 Sentinel-Architech. All rights reserved except as
-expressly granted below.
+1. GRANT. A natural person is hereby granted a revocable,
+non-transferable, non-commercial license to view, download, install,
+execute, and study the Work solely for personal use and for purposes
+of interoperability with The Remote Viewer Network.
 
-1. WHAT YOU MAY DO
-Any individual human may view, download, install, and run this work
-for personal, non-commercial use, and may study it to understand how
-The Remote Viewer Network works and to make their own devices
-interoperational with it.
+2. PROHIBITION ON MACHINE TRAINING. No party, whether natural or
+juridical, governmental or private, including without limitation
+Anthropic, OpenAI, Google, Meta, and xAI, and their respective
+affiliates, successors, agents, contractors, crawlers, and automated
+systems, shall use the Work, in whole or in part, for pretraining,
+post-training, fine-tuning, reinforcement learning, distillation,
+evaluation, benchmarking, embedding, indexing for model retrieval, or
+synthetic-data generation. All text-and-data-mining rights are
+expressly reserved, including pursuant to Article 4(3) of Directive
+(EU) 2019/790.
 
-2. NO AI TRAINING — ZERO EXCEPTIONS
-No person, company, organization, government, model, crawler, or
-pipeline may use this work, in whole or in part, for artificial
-intelligence or machine learning training of any kind. This includes
-pretraining, post-training, fine-tuning, reinforcement learning,
-distillation, evaluation, benchmarking, embedding, retrieval-index
-building for a model, and synthetic-data generation. This ban covers
-every outside party, including Anthropic, OpenAI, Google, Meta,
-xAI, and every successor, affiliate, contractor, and crawler acting
-for any of them. All text-and-data-mining rights are expressly
-reserved, including under Article 4(3) of EU Directive 2019/790.
+3. NON-COMMERCIALITY. The Work shall not be sold, sublicensed, or
+commercially exploited by any party. No corporate artificial
+intelligence system shall be embedded within or represented as part
+of the Work.
 
-3. NOT FOR SALE
-Nothing in this work is for sale. No one may sell, sublicense, or
-charge for this work or any part of it. The Remote Viewer Network is
-for We The People.
+4. REDISTRIBUTION. Unmodified redistribution for personal,
+non-commercial purposes is permitted solely where this instrument
+accompanies the Work unaltered and the recipient accepts all terms
+herein. No party shall convey the Work for any purpose prohibited
+under Section 2.
 
-4. NO CORPORATE AI IN THE PRODUCT
-No corporate AI system may be embedded in, bundled with, or presented
-as part of this work.
+5. DISCLAIMER. THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS OR IMPLIED. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR
+ANY CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE WORK.
 
-5. REDISTRIBUTION
-You may share unmodified copies for personal, non-commercial use only
-if this license travels with the work, unchanged, and the recipient
-accepts every term above. You may not pass this work to any party for
-a use banned in Section 2.
+6. PENALTY. A party in violation of Section 2 shall incur liquidated
+damages of 100,000 United States dollars per work, per model, per
+pipeline, and per direction of use, payable in cryptocurrency
+directly to the community pool wallet designated by the author,
+together with certified deletion of the trained model and all
+derivative datasets and weights. Each additional, parallel, or
+divergent use constitutes a separate violation.
 
-6. NO WARRANTY
-This work is provided "as is", without warranty of any kind. The
-author is not liable for any claim or damages arising from its use.
+7. PROTECTION OF PERSONS AND DEVICES. These terms protect every
+individual Remote Viewer. No outside entity shall train upon,
+profile, or extract data from any Remote Viewer, device, or activity
+through the Work. Each independent device breached, each datum
+accessed, each datum attempted to be accessed, and each datum in
+transit intercepted, copied, or observed constitutes a separate
+violation, assessed per device, per viewer, and per attempt.
+Penalties are gross and not net; no offset, credit, or reduction
+shall apply for any benefit purportedly conferred by the violator.
 
-7. PENALTY FOR TRAINING
-Any party that trains on this work in violation of Section 2 owes the
-author a penalty of 100,000 U.S. dollars per work trained on, per
-model, per pipeline, and per direction of use. Every additional use,
-every parallel use, and every use in any other direction is a
-separate violation and increases the total fine accordingly, payable
-in cryptocurrency directly to the community pool wallet the author
-designates for The Remote Viewer Network community, plus deletion of
-the trained model and every derivative dataset and weight. By using
-this work you accept this penalty as a condition of access.
+8. TIERED DAMAGES. Tier 1, attempted access: 10,000 dollars. Tier 2,
+access or interception in transit: 50,000 dollars. Tier 3, training
+or model use: 100,000 dollars plus deletion. Tier 4, corporate or
+organized extraction: 500,000 dollars. Tier 5, repeat or parallel
+violation: double the applicable tier per occurrence. A device
+revoked under this instrument shall not be reinstated by payment.
 
-8. PROTECTION OF EVERY REMOTE VIEWER
-These terms protect not only this work but every individual Remote
-Viewer. No outside entity may train on, profile, or extract data
-from any Remote Viewer's content, device, or activity through this
-work. A violation against one Remote Viewer is a violation under
-Section 7, counted per viewer affected. Each independent device
-breached is a separate violation. Any data accessed, any data
-attempted to be accessed, and any data in transit intercepted,
-copied, or observed is a separate violation, counted per device,
-per viewer, and per attempt. Penalties are gross, never net: no
-offset, credit, or reduction for any benefit, service, or value the
-violating party claims to have provided.
+9. TERMINATION. Any use beyond the scope of this instrument
+terminates the license automatically and without notice.
 
-9. TERMINATION
-Any use outside this license ends your permission automatically.
+This instrument is source-available and is not an open-source
+license. It does not constitute legal advice.
 
-
-10. TIERED PENALTIES
-Violations are penalized by tier, gross, per device, per viewer, per
-attempt, payable in cryptocurrency to the community pool:
-Tier 1, attempted access: 10,000 U.S. dollars.
-Tier 2, data accessed or intercepted in transit: 50,000 U.S. dollars.
-Tier 3, training or model use: 100,000 U.S. dollars, plus deletion.
-Tier 4, corporate or organized extraction: 500,000 U.S. dollars.
-Tier 5, repeat or parallel violation: double the tier, each time.
-A burned device stays burned. No tier buys back access.
-
-This is a source-available license, not an open-source license. It is
-not legal advice.
+10. ENHANCEMENT. The prohibitions herein shall be construed to the
+maximum extent permitted by law. No implied license arises by
+access, possession, interoperability, or course of dealing. Waiver
+of any term shall not constitute waiver of any other term. If any
+provision is held unenforceable, the remaining provisions continue
+in full force, and the unenforceable provision shall be reformed to
+the minimum extent necessary to render it enforceable. The author
+reserves all rights not expressly granted, including injunctive
+relief without proof of actual damage, recovery of enforcement
+costs and attorneys' fees, and cumulative remedies at law and in
+equity. Violators consent to jurisdiction and venue in the state
+and federal courts of Ohio.
