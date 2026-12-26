@@ -37,8 +37,8 @@ This repo is public — anyone can open the
 3. Open "The Remote Viewer Network".
 
 No Play Store, no Google account, no terminal. Works on Android 5.0 and up —
-phones, tablets, Chromebooks, and GrapheneOS. Verified running in the field
-on a Pixel 7 (GrapheneOS) and a Pixel 6a on launch night, Oct 20, 2026.
+phones and tablets. Verified running in the field
+on the shield on launch night, Oct 20, 2026.
 
 > **Field note:** TRV is required, by rule, to sustain connection resets.
 > The people TRV is built for are the ones whose connections drop.
@@ -58,8 +58,8 @@ Network on your own device.
 
 - **Native stack only.** No web wrappers, no corporate SDKs.
 - **Zero bloat, zero corporate, zero backdoors.** minimal dependencies.
-- **Public releases, not open source.** Chosen licence: AGPL-3.0
-  (planned; no LICENSE file added yet).
+- **Public releases, not open source.** The LICENSE and
+  NO-TRAINING-LICENSE.md in this repository govern use.
 - **Everything on-device.** Your data stays on your device.
 - **Encrypted per individual Remote Viewer** — design goal; profile
   encryption is not implemented yet.
@@ -92,3 +92,10 @@ flowchart LR
   Rel -. planned .-> IPFS["IPFS (pinned copies of releases and this page)"]
 ```
 Solid lines exist today. Dotted lines are plans, not live yet. Details: `docs/DECENTRALIZATION.md` in The-Remote-Viewer-Native-Source.
+
+## Proven record
+
+- **Shield** — native screenshot, keyboard, Ask, Gateways, automatic sync.
+- **Forge** — desktop opens; Black Box packages built and flashed.
+- **Black Box** — wake, shhh, date, time, and temperature synced; battery
+  drain still failing and named plainly.
