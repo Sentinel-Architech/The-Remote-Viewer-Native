@@ -21,7 +21,7 @@
 # The Remote Viewer Network
 
 A sovereign, local-first, zero-trust network — social, communications,
-education, and safety in one native app, built by one founder.
+education, and safety in one native app, built for We The People.
 Everything runs on your device. No cloud, no tracking, no backdoors.
 
 ## Download & install
@@ -40,10 +40,8 @@ No Play Store, no Google account, no terminal. Works on Android 5.0 and up —
 phones, tablets, Chromebooks, and GrapheneOS. Verified running in the field
 on a Pixel 7 (GrapheneOS) and a Pixel 6a on launch night, Oct 20, 2026.
 
-> **Field note, launch night — Oct 20, 2026:** the architect's home WiFi
-> can't stay up for one evening — which is why TRV is required, by rule, to
-> sustain WiFi resets. The people TRV is built for are the ones whose
-> connections drop.
+> **Field note:** TRV is required, by rule, to sustain connection resets.
+> The people TRV is built for are the ones whose connections drop.
 
 ## About this repository
 
@@ -51,10 +49,10 @@ This is the download home of The Remote Viewer Network. It is public —
 the releases and this page are open to everyone. The source code lives
 in a separate repo, which stays private.
 
-By the founder's rule, only what is already commonly known
-lives in public. The source repo stays private; this repo — made public
-on Nov 18, 2026 — carries the releases and this page. Anyone who installs from
-these releases is a Founding Member — 100% everything, unlimited.
+Only what is already commonly known lives in public. The source repo
+stays private; this repo — made public on Nov 18, 2026 — carries the
+releases and this page. Download, install, and explore The Remote Viewer
+Network on your own device.
 
 ## Principles
 
@@ -65,8 +63,7 @@ these releases is a Founding Member — 100% everything, unlimited.
 - **Everything on-device.** Your data stays on your device.
 - **Encrypted per individual Remote Viewer** — design goal; profile
   encryption is not implemented yet.
-- **The user retains full ownership.** No human may claim ownership
-  because their AI helped create an aspect.
+- **The user retains full ownership.** Your device, your data, your Sentinel.
 - **Children protected by design.** Suspected child exploitation is
   reported anonymously to NCMEC and law enforcement by design.
 
