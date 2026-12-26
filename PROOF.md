@@ -11,6 +11,14 @@ Pushed is not built; fed is not proven.
 - Gateways and rooms explored from native screenshots — proven.
 - Automatic sync to Black Box: date, time, temperature — proven.
 - Press-and-hold update road — proven.
+- Readable fonts judged on device, 0.9.78 — proven.
+- Tier colors from the insignia judged on device, 0.9.78 — proven.
+- Photoreal insignia-metal icons, Home and Gateways, 0.9.80 — proven.
+
+## 6a
+
+- TRVN 0.9.76 installed and opened — proven.
+- Update page standing, up to date — proven.
 
 ## Forge
 
@@ -26,7 +34,8 @@ Pushed is not built; fed is not proven.
 - Battery drain — failing, named plainly: 98% to 33% in one
   evening. Days of battery are not proven.
 
-## Standing
+## Not proven
 
+- Digital ID camera capture — not proven; camera did not come up.
 - Continuous integration is red until Jan 1, 2027; Actions
   minutes are exhausted. Named plainly, not dressed up.
