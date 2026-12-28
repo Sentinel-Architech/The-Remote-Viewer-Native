@@ -1,6 +1,6 @@
 # Proof ledger — proven only
 
-Updated Dec 27, 2026 EST (night). A row stands here only on hardware
+Updated Dec 28, 2026 EST. A row stands here only on hardware
 evidence. Renders and host tests are not hardware proof.
 Pushed is not built; fed is not proven; staged is not proven.
 Nothing exclusive to the network is recorded here: nickname,
@@ -69,14 +69,78 @@ version, worked or failed, and date only.
   end: clean compile on host and phone targets, 4,669
   host tests passed and 0 failed, the device-format
   pass green at every device size, and the fed files
-  verified byte-exact after feeding. Fed is not proven:
-  hardware judgment on the Shield is owed, and 0.9.107
-  does not stand here as proven on the device.
-- Fixes for the failing Shield rows above are built
-  into 0.9.107 (typing, selection, temperature place,
-  Library, camera road, share-code install). Until
-  judged on the device they stand wired, not proven,
-  and the failing rows stand as written.
+  verified byte-exact after feeding. Judged on the
+  Shield Dec 28, 2026 - the proven and failed rows
+  from that judgment stand below.
+- Fixes for the failing Shield rows above were built
+  into 0.9.107 and judged Dec 28, 2026. Typing failed
+  again (row below). Library and the card share road
+  proved (rows below). The older failing rows that
+  morning did not reach - selection, temperature ask,
+  simulations, shop, gateways order, digital ID -
+  stand as written, neither proven nor cleared.
+- My Card QR - proven Dec 28, 2026 on 0.9.107: the
+  card draws clean, the consent toggles gate exactly
+  what rides (all off: nothing of yours rides this
+  QR; handle and display name on: the code rebuilds
+  and names what it carries), and Share opens the
+  system share sheet with the card and the install
+  link.
+- Library - proven Dec 28, 2026 on 0.9.107: shelves
+  stand (Gateway 3 titles, Declassified Shelf 51
+  titles, Bills 1 title), 6 papers on this device,
+  and the Gateway Process document opens. Named
+  oddity: the "inspired by" line is the tap that
+  opens it - a door that does not look like one.
+- COMM - proven Dec 28, 2026 on 0.9.107 at the home
+  level: the five doors stand (Sentinel, Calling,
+  Text, Email, Emergency) and 170 contacts are in.
+  Texts stand at 0 because the texts permission was
+  never given; the app says so plainly and names the
+  road to change it. Door-level proof inside COMM
+  is still owed.
+- Profile save road - proven Dec 28, 2026 on
+  0.9.107: the save button stands and the profile
+  is saved and read back on this device. Changing
+  the handle is blocked by the typing failure below,
+  so the change-and-save loop is not proven.
+- Black Box link panel - proven Dec 28, 2026 on
+  0.9.107: linked and synced with the board, clock
+  set from this phone with the board's ack,
+  temperature carried with its age shown.
+- Typing - failing on 0.9.107, Dec 28, 2026: the
+  keyboard does not rise in any TRVN text field -
+  Ask, the Contacts code field, the Vault
+  passphrase field, the handle field. The field
+  takes focus and shows a cursor; no keyboard
+  comes. The Dec 27 keyboard fix did not land on
+  the device. One root blocks every typing surface.
+- Vault unlock - failing on 0.9.107, Dec 28, 2026:
+  both roads down. The passphrase field is blocked
+  by the typing failure. Unlock With This Phone
+  blacks the screen over the fingerprint prompt,
+  so the fingerprint cannot be given and the
+  unlock does not complete. Ruled on the spot: a
+  blackout counts as a security plus only if the
+  unlock completes behind it; it did not, so it
+  stands as a fault. The Vault is unreachable on
+  0.9.107.
+- Profile picture - failing on 0.9.107, Dec 28,
+  2026: the crop screen runs its numbers (square
+  864x864 of 1080x2400) and the photo itself never
+  renders - black where the picture should be.
+- News - failing on 0.9.107, Dec 28, 2026: the
+  fetch returns 125 new items, all 125 federal,
+  zero local, under a screen that promises your
+  area news; and no headlines render at all - "No
+  headlines yet" stands even after the Fetch tap
+  the screen itself directs.
+- Place-keeping - failing Dec 28, 2026: TRVN has
+  never reopened to the page it was left on; every
+  open starts fresh from the beginning.
+- Profile verification tier line - failing on
+  0.9.107, Dec 28, 2026: the line shows the handle
+  where a level belongs.
 - 0.9.106 fed Dec 27, 2026 and superseded by 0.9.107
   the same night - not proven.
 
@@ -86,9 +150,20 @@ version, worked or failed, and date only.
 - Update page standing, up to date — proven.
 - Later builds on the 6a — not proven.
 
-- 0.9.107 - not proven on the 6a. The fix for the
-  update refusal is in the 0.9.107 source; the
-  install-over proof by share code is owed.
+- QR install-over - proven Dec 28, 2026 on
+  0.9.107: scan, download, installed over the old
+  build with no refusal - the road that refused
+  from 0.9.76 now completes.
+- First run - proven Dec 28, 2026: title, tutorial,
+  Terms version 3, TRVN email, migrate-or-decline,
+  in the settled order, ending at Home with the
+  account standing on the device.
+- Gateways render on the 6a - proven Dec 28, 2026.
+- Create TRVN Email screen - failing on the 6a,
+  Dec 28, 2026: the screen renders doubled and
+  overlapping on the smaller screen - the field
+  drawn twice, text running through itself. The
+  other 6a screens judged draw clean.
 
 ## Forge
 
@@ -121,10 +196,14 @@ version, worked or failed, and date only.
 - Brain on the laptop first, as the freeze-confidence
   gate — not proven on the forge yet.
 
-- 0.9.107 desktop fed Dec 27, 2026 - gate-proven on
-  the build end, as on the Shield. Judgment is owed
-  when the forge is next opened; not proven on the
-  forge.
+- 0.9.107 desktop - judgment attempted Dec 28,
+  2026, not completed: the in-app update download
+  ran with no percent and no progress shown, and
+  the owner closed it out for taking too long. The
+  standing copy is untouched (the companion swaps
+  only on a completed download). Judgment still
+  owed. Percent progress on the update download
+  is named a fault owed to the next build.
 
 ## Black Box
 
@@ -199,17 +278,58 @@ version, worked or failed, and date only.
   10:53 PM EST. Days of battery are not proven.
 - 0.9.100-board staged Dec 27, 2026 - staged only,
   not flashed, not proven.
-- 0.9.101-board staged Dec 27, 2026: the link and
-  temperature self-healing fix, the sleep-face line
-  fit, and drain logging are built and wired in its
-  source - wired, not proven. Not yet flashed. The
-  drain itself is not fixed in it, only measured.
+- 0.9.101-board flashed plain from the forge
+  Dec 28, 2026, 8:53 AM EST - every region hash
+  verified, no erase. Proven.
+- Both locked faces on 0.9.101-board - proven
+  Dec 28, 2026: wake and sleep faces render as
+  locked, version on the face, clock true. The
+  sleep-face last-seen line fits whole - the
+  0.9.101 line-fit fix is proven.
+- Touch on 0.9.101-board - proven Dec 28, 2026 on
+  cold power-on boots: the touch tutorial steps
+  pass and swipe up wakes sleep to wake face.
+- Link, sync, and temperature with the Shield -
+  proven Dec 28, 2026 on 0.9.101-board: linked
+  2 minutes, board heard less than a minute
+  before, clock set from the phone with the
+  board's ack, temperature carried as 36F with
+  its age (34 minutes) shown plainly.
+- Voice memo sync - proven Dec 28, 2026: a memo
+  recorded by a button press on the board stored
+  and synced to the phone on its own.
+- Warm-reset boots - failing on 0.9.101-board,
+  named Dec 28, 2026: on warm resets only (the
+  post-flash reset, a monitor reset) the board
+  came up white-faced with the touch controller
+  silent - its own log read touch chip 0x00, no
+  input device, face 0. Cold power-on boots
+  clean. Root cause not proven; the fix is owed
+  to the next board build.
+- Battery drain - still not proven on
+  0.9.101-board: trend logging only. The board's
+  own estimate at 99% on Dec 28, 2026 was about
+  10 hours left. Days of battery are not in
+  reach and are not claimed.
 
 ## Not proven
 
 - Digital ID camera capture — not proven; camera did not come up.
 - Continuous integration is red until Jan 1, 2027; Actions
   minutes are exhausted. Named plainly, not dressed up.
-- 0.9.107 hardware judgment - owed on Shield, forge,
-  and 6a. Gate-proven and fed; not proven on any
-  device.
+- 0.9.107 hardware judgment - done on Shield and
+  6a Dec 28, 2026 (rows above, proven and failed
+  alike); still owed on the forge.
+- Clan sync skeleton - host proof only, Dec 28,
+  2026: two nodes on the build machine exchanged
+  signed deltas and ended with identical state,
+  9 of 9 tests. Not wired into the app; not on
+  any device.
+- Ghost tax - built in source, host tests green,
+  Dec 28, 2026; not wired to any surface and not
+  in any fed build. Not proven.
+- Verification ladder, levels 1-3 - rewired in
+  source, host tests green, Dec 28, 2026 (one
+  pre-existing failure in another lane, named in
+  its record); not in any fed build. Not proven
+  on hardware.
