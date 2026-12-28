@@ -35,8 +35,9 @@ version, worked or failed, and date only.
 - Typing — failing Dec 26-27, 2026: Ask and Vault typing
   failed Dec 26; on 0.9.102 the emergency passphrase field
   and the Ask field would not take typing Dec 27.
-- Selection — failing Dec 27, 2026: Wallet and Shields
-  items could not be selected.
+- Wallet selection — proven Dec 27, 2026.
+- Shields selection — failing Dec 27, 2026: items could
+  not be selected. A later fix is not proven on the device.
 - Temperature ask — failing Dec 27, 2026: the answer given
   was not the temperature asked for.
 - Simulations — failing Dec 27, 2026: controls covered the
@@ -75,10 +76,13 @@ version, worked or failed, and date only.
   the forge copy was stuck on an old build with no install
   button shown, then caught up to 0.9.100 and 0.9.101.
   The stuck state is named failing for that run.
-- Lines — failing Dec 27, 2026: lines still stood in
-  0.9.100 and 0.9.101 on the forge; the desktop was closed
-  over them. A line-free desktop judgment is not proven;
-  the later build has not been judged on the forge.
+- Lines — failing in 0.9.100 and 0.9.101 on the forge
+  Dec 27, 2026; gone in the later Dec 27, 2026 desktop
+  judgment — proven for that judgment.
+- Brain check on the forge Dec 27, 2026: 10 of 10 lanes
+  green — proven for that check.
+- Shop standing on the forge Dec 27, 2026 — proven as seen.
+- Library standing on the forge Dec 27, 2026 — proven as seen.
 - Desktop shape — failing in the Dec 27, 2026 judgment:
   opening and Home felt like two different pages, the
   whole was too chunky, the right side far too big,
@@ -109,7 +113,10 @@ version, worked or failed, and date only.
   correct, temperature shown with its age, battery percent and
   time estimate shown, lock right-side up — proven.
 - 0.9.82-board judged The Sentinel Standard on the board
-  Dec 27, 2026, with swipes named as the exception.
+  Dec 27, 2026, with swipes named as the exception then.
+- Swipe up and swipe down — proven on 0.9.94-board
+  Dec 27, 2026 afternoon. Other swipe directions are
+  not proven by that judgment.
 - Shhh asleep and slightly on, visible and not dark, read on
   the board Dec 27, 2026 at midday and again that afternoon —
   proven for those runs.
@@ -127,8 +134,13 @@ version, worked or failed, and date only.
   the board — observed Dec 27, 2026. The standing law since:
   asleep slightly on, never on by itself unless the battery
   is dead. A fix is staged, not proven on the board.
-- Swipes — not proven; the named exception in the Dec 27,
-  2026 judgment.
+- Recording started on its own — failing Dec 27, 2026.
+  A fix is staged, not proven on the board.
+- Stopping recording took many swipes — failing
+  Dec 27, 2026. A fix is staged, not proven on the board.
+- Lock icon removed in the staged build Dec 27, 2026 —
+  staged only, not proven on the board until flashed
+  and judged there.
 - Hear and speak — not proven on the board.
 - Update over the air to the board — not proven on the board.
 - Later staged board builds — staged only, not proven on

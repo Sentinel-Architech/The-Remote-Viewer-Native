@@ -75,8 +75,10 @@ The app was first verified on real devices on launch night, Oct 20, 2026.
 
 Not yet real: on-device AI model, profile encryption, QR, optical air-gap,
 native hardware bindings, and SQLite storage are still stubs. The Solana
-identity registry is **live on devnet** (deployed Nov 17, 2026); the
-token/governance track is also live on devnet (token, staking, referral,
+identity registry was deployed to devnet on Nov 17, 2026, but its
+devnet standing has **lapsed** — the program account was not found in
+a Dec 24, 2026 check, and redeploy is owed (corrected Dec 27, 2026);
+the token/governance track was deployed to devnet Nov 2026 (token, staking, referral,
 transfer hook, anti-dump, and gateway programs deployed Nov 17–18, 2026).
 Mainnet is not deployed.
 
