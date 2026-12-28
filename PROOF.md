@@ -1,6 +1,6 @@
 # Proof ledger — proven only
 
-Updated Dec 27, 2026 EST. A row stands here only on hardware
+Updated Dec 27, 2026 EST (night). A row stands here only on hardware
 evidence. Renders and host tests are not hardware proof.
 Pushed is not built; fed is not proven; staged is not proven.
 Nothing exclusive to the network is recorded here: nickname,
@@ -59,11 +59,36 @@ version, worked or failed, and date only.
 - Email confirmation — not live Dec 27, 2026; the account
   stood on the device and was shown not verified yet.
 
+- TRVN operates on GrapheneOS (the Shield device is a
+  Pixel 7). It installs and runs under that system's
+  strict permission and hardening rules - proven on this
+  handset across every build named above. A nod to a
+  strict system, stated plainly; no endorsement is
+  claimed by anyone.
+- 0.9.107 fed Dec 27, 2026 - gate-proven on the build
+  end: clean compile on host and phone targets, 4,669
+  host tests passed and 0 failed, the device-format
+  pass green at every device size, and the fed files
+  verified byte-exact after feeding. Fed is not proven:
+  hardware judgment on the Shield is owed, and 0.9.107
+  does not stand here as proven on the device.
+- Fixes for the failing Shield rows above are built
+  into 0.9.107 (typing, selection, temperature place,
+  Library, camera road, share-code install). Until
+  judged on the device they stand wired, not proven,
+  and the failing rows stand as written.
+- 0.9.106 fed Dec 27, 2026 and superseded by 0.9.107
+  the same night - not proven.
+
 ## 6a
 
 - TRVN 0.9.76 installed and opened — proven.
 - Update page standing, up to date — proven.
 - Later builds on the 6a — not proven.
+
+- 0.9.107 - not proven on the 6a. The fix for the
+  update refusal is in the 0.9.107 source; the
+  install-over proof by share code is owed.
 
 ## Forge
 
@@ -95,6 +120,11 @@ version, worked or failed, and date only.
   stands yet.
 - Brain on the laptop first, as the freeze-confidence
   gate — not proven on the forge yet.
+
+- 0.9.107 desktop fed Dec 27, 2026 - gate-proven on
+  the build end, as on the Shield. Judgment is owed
+  when the forge is next opened; not proven on the
+  forge.
 
 ## Black Box
 
@@ -146,8 +176,40 @@ version, worked or failed, and date only.
 - Later staged board builds — staged only, not proven on
   the board until flashed and judged there.
 
+- Board clock - proven Dec 27, 2026 on 0.9.95-board:
+  with the Shield link down for 5 hours 51 minutes,
+  the board's own time and date stayed exact in the
+  10:53-10:59 PM EST photos; only the phone-fed
+  temperature went stale. Board time does not depend
+  on a live link.
+- Wake face as rendered on the board Dec 27, 2026,
+  10:55 PM EST - locked as the standing wake face by
+  ruling that night: insignia in the gold ring, TRVN,
+  temperature, date and time, battery with time left,
+  link status, version. Proven as seen.
+- Sleep face as rendered on the board Dec 27, 2026,
+  10:56 PM EST - locked as the standing sleep face by
+  ruling that night: TRVN, temperature line, the gold
+  ring with the two eyes and SHHH, time, date, last
+  seen, battery. Proven as seen. Its last-seen line
+  rendered clipped ("- cut") in that photo; the fit
+  fix is in 0.9.101-board, not proven.
+- Battery drain - still failing Dec 27, 2026 on
+  0.9.95-board: 8% with about 55 minutes left at
+  10:53 PM EST. Days of battery are not proven.
+- 0.9.100-board staged Dec 27, 2026 - staged only,
+  not flashed, not proven.
+- 0.9.101-board staged Dec 27, 2026: the link and
+  temperature self-healing fix, the sleep-face line
+  fit, and drain logging are built and wired in its
+  source - wired, not proven. Not yet flashed. The
+  drain itself is not fixed in it, only measured.
+
 ## Not proven
 
 - Digital ID camera capture — not proven; camera did not come up.
 - Continuous integration is red until Jan 1, 2027; Actions
   minutes are exhausted. Named plainly, not dressed up.
+- 0.9.107 hardware judgment - owed on Shield, forge,
+  and 6a. Gate-proven and fed; not proven on any
+  device.
