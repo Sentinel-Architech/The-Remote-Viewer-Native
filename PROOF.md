@@ -1,6 +1,6 @@
 # Proof ledger — proven only
 
-Updated Dec 28, 2026 EST. A row stands here only on hardware
+Updated Dec 29, 2026 EST. A row stands here only on hardware
 evidence. Renders and host tests are not hardware proof.
 Pushed is not built; fed is not proven; staged is not proven.
 Nothing exclusive to the network is recorded here: nickname,
@@ -144,6 +144,38 @@ version, worked or failed, and date only.
 - 0.9.106 fed Dec 27, 2026 and superseded by 0.9.107
   the same night - not proven.
 
+- 0.9.112 judged on the Shield Dec 29, 2026: Home
+  and Gateway as designed; the keyboard works at
+  the Home Ask (typed and sent); Ask answered with
+  a weather line whose source and age stood on its
+  face. Brain check 11 of 13 lanes green - Speaks
+  answer and Hears free words the two honest
+  failures, named on the screen.
+- Share - failing on 0.9.112, Dec 29, 2026: Share
+  sends text and a link, not the QR picture alone.
+  The fix is built into 0.9.113; its proof on the
+  device is still owed.
+- 0.9.113 standing on the Shield Dec 29, 2026 -
+  the Update room shows percent, megabytes, rate,
+  and the progress bar, all standing: proven as
+  seen. The percent the forge judgment was owed
+  stands on the phone.
+- Appearance room - failing on 0.9.113, Dec 29,
+  2026: the intro's third line stands covered by
+  the Text size card. The Migration room carries
+  the same overlap fault; its fix is built into
+  0.9.114, not proven on the device.
+- Digital ID - the flow completed on its screens
+  Dec 29, 2026 (front, back, selfie saved and
+  sealed, verification open), and stands NOT
+  proven by the owner's judgment: the save is
+  asserted in words and nothing is shown read
+  back. A save the Viewer cannot see read back
+  does not meet the standard.
+- Profile picture - failing again Dec 29, 2026:
+  after photos were taken, the room still reads
+  "No profile picture yet."
+
 ## 6a
 
 - TRVN 0.9.76 installed and opened — proven.
@@ -164,6 +196,30 @@ version, worked or failed, and date only.
   overlapping on the smaller screen - the field
   drawn twice, text running through itself. The
   other 6a screens judged draw clean.
+
+## Second phone
+
+- First outside install - proven Dec 28, 2026:
+  TRVN installed on a second phone in second
+  hands through the shared link, and her in-app
+  update worked on her end - "it updated on her
+  end." Proven.
+- Install by scanning the card QR - not proven:
+  no one has installed by scanning it. Her
+  install rode the link; the QR stood as
+  decoration. One cold scan on a phone that
+  never held TRVN is still owed.
+- Her bug report - filed in the app Dec 29, 2026
+  and told it sent; it stands queued on her
+  device, not delivered. The gossip road it rides
+  is ceremony-gated and fail-closed. Kept, not
+  lost; delivery not proven. The founder road
+  built into 0.9.114 answers this; not proven on
+  hardware yet.
+- The second Viewer exploring on the forge -
+  proven as seen Dec 29, 2026: the Library
+  reader in her hands, a declassified briefing
+  handout open, page 2 of 99, her place shown.
 
 ## Forge
 
@@ -204,6 +260,73 @@ version, worked or failed, and date only.
   only on a completed download). Judgment still
   owed. Percent progress on the update download
   is named a fault owed to the next build.
+
+- 0.9.113 desktop update - proven Dec 29, 2026:
+  the forge jumped 0.9.109 to 0.9.113 in one
+  step, straight to the most recent build. The
+  relaunched binary reads back 0.9.113-desktop.1
+  in its own stamp.
+- In-app download showing - failing Dec 29, 2026:
+  the download crawled for minutes with no rate
+  and no stall verdict; Cancel did not answer;
+  the window was closed by hand to end it. The
+  file swap itself had completed - the launcher
+  log shows the new binary changed at 9:47 PM -
+  and the screen read "Up to date (0.9.113)"
+  while the running window still wore 0.9.109:
+  the claim spoke of the disk while the man
+  looked at the window. The seconds-and-shown
+  standard for updates is not met on the desktop.
+- Desktop Update room - failing parity Dec 29,
+  2026: the bar stands alone, no percent and no
+  time left; the phone shows both.
+- Window icon - proven Dec 29, 2026 on 0.9.113:
+  the running window wears the Insignia itself
+  in the taskbar. Judged by the owner: "A nice
+  update."
+- Brain check on the forge Dec 29, 2026 on
+  0.9.113: 13 of 13 lanes green - proven for
+  that check, Speaks answer and Hears free words
+  among them. The same screen names the owed
+  column still: a trained native pack and
+  free-form reasoning.
+- Start window - proven for one full run Dec 29,
+  2026: the brain already awake before the
+  window opened; the window ran 1,568 seconds
+  through the whole tour and exited code 0 -
+  "The Sentinel closed normally." Freeze-free
+  over time is still not proven; one clean run
+  is counted, not crowned.
+- Library on the forge on 0.9.113 - proven as
+  seen Dec 29, 2026: shelves stand, and place
+  is kept (Continue Reading, page 2 of 50, 4%).
+  A title whose pages are not on this device
+  confesses it in plain words, and prints its
+  rights as claimed by shelf, not yet evidenced
+  per title.
+- COMM on the forge - the five doors stand and
+  operate, and the room states its limits
+  honestly; judged badly disjointed as a
+  composition Dec 29, 2026. Failing as a
+  composition; operational as doors.
+- Desktop composition - judged on the forge
+  Dec 29, 2026 against two rulings given that
+  night: Gateway tiles stand square, where the
+  round form governs; and the Home Insignia
+  stands small in a wide empty screen, where
+  every visual aspect must almost fill its
+  screen. Corrections are not yet built.
+- Vault unlock on the forge - not proven
+  Dec 29, 2026: the unlock invoked the
+  computer's own prompt, the fingerprint was
+  not recognized, attempts ran out, and the
+  Vault sealed its key by design. The recovery
+  road stands. Unlock does not.
+- Verify Identity on the desktop - proven as
+  seen Dec 29, 2026: it declines to show a
+  verified state it did not earn and sends the
+  Viewer to the phone, where standing follows
+  the profile.
 
 ## Black Box
 
@@ -312,6 +435,18 @@ version, worked or failed, and date only.
   10 hours left. Days of battery are not in
   reach and are not claimed.
 
+- 0.9.107-board standing Dec 29, 2026: the
+  touch-ID gate proven; faced boots panic on a
+  later drawing of the Gateway circle - failing;
+  the guard bounds out at a streak of three into
+  a faceless dark stand, stable there (heartbeat
+  unbroken to 872 seconds, memory steady) -
+  proven for that stand. Dark-stand drain about
+  10 percent an hour; days of battery are not
+  proven.
+- 0.9.108-board built and packaged Dec 29, 2026
+  - staged only, not flashed, not proven.
+
 ## Not proven
 
 - Digital ID camera capture — not proven; camera did not come up.
@@ -333,3 +468,11 @@ version, worked or failed, and date only.
   pre-existing failure in another lane, named in
   its record); not in any fed build. Not proven
   on hardware.
+- Install by scanning the card QR - not proven;
+  every install so far rode the shared link.
+- The key ceremony - not done. The Ask pins and
+  live gossip stand gated; the founder road for
+  bug reports is built into 0.9.114, not proven
+  on hardware.
+- 0.9.114 - its gate was still walking on
+  Dec 29, 2026. Nothing in it is proven.
