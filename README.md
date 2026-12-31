@@ -1,5 +1,7 @@
 <p align="center"><img src="The-Sentinel-Standard-Desktop.jpg" alt="The Remote Viewer Network — the Sentinel Standard" width="100%"></p>
 
+<p align="center"><strong>TRVN — your identity, yours to burn.</strong></p>
+
 # ⬇️ DOWNLOAD THE APP — FREE
 
 **The Remote Viewer Network** — a private, local-first app that lives on your phone. Your data stays on your device. No cloud, no tracking.
