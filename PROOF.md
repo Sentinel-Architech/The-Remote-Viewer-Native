@@ -1,3 +1,5 @@
+<p align="center"><img src="The-Sentinel-Standard-Medallion.jpg" alt="The Remote Viewer Network — Founding Medallion" width="300"></p>
+
 # Proof ledger — proven only
 
 Updated Dec 30, 2026 EST. A row stands here only on hardware
