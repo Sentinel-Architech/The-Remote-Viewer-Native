@@ -12,6 +12,6 @@ Please include:
 We will reply as soon as we can. Please give us time to fix it before you share it.
 
 ## What we do
-- Secrets scan (gitleaks) on every push.
-- Code scan (Semgrep / CodeQL) and dependency updates (Dependabot).
+- Secrets scan (gitleaks), code scan (Semgrep / CodeQL), and dependency updates (Dependabot) are the standing practice on this repo when GitHub Actions runs.
+- Plainly stated: Actions minutes stand exhausted, and continuous integration stands red until Jan 1, 2027, when the minutes return. Until then those scans are not running — no scan is claimed here that is not running.
 - No tokens, keys, or personal data belong in this repo.

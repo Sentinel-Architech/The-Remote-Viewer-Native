@@ -1,20 +1,18 @@
 # ⬇️ DOWNLOAD THE APP — FREE
 
-# [📥 TAP HERE TO DOWNLOAD THE REMOTE VIEWER](https://github.com/Sentinel-Architech/The-Remote-Viewer-Native/releases/latest/download/TRV-latest.apk)
-
 **The Remote Viewer Network** — a private, local-first app that lives on your phone. Your data stays on your device. No cloud, no tracking.
 
 - **Free.** No charge, ever, to download and install.
-- **No account.** No sign-up, no email, no Google account.
-- **No app store.** The file comes straight from this page to your phone.
+- **An account, made on your own device.** The first run walks you through it: title, tutorial, the Terms, then you register with a TRVN email and climb the verification ladder. No Google account, no outside sign-up.
+- **No app store, and no download from this page.** New installs ride the QR card or a shared install link to TRVN's own update feed, which serves the install file, TRVN.apk. Once TRVN stands on your device, the app updates itself from that same feed, in place, straight to the newest build.
 - **Works on Android** phones and tablets (Android 5.0 and up).
 
 ### How to install (about a minute)
 
-1. Tap the big download link above. A file (about 34 MB, roughly the size of a short video) will download.
+1. Scan the QR card, or open a shared install link. A file (about 51 MB, roughly the size of a short video) will download from the update feed.
 2. Tap the downloaded file.
 3. Your phone may show a warning — that is normal for any app that does not come from a store. Tap **Install anyway**, or go to **Settings** and turn on **Allow from this source**, then tap the file again.
-4. Tap **Open**. You are in.
+4. Tap **Open**. The first run takes you through the title, the tutorial, and the Terms, then registration with a TRVN email. You are in.
 
 ---
 
@@ -26,15 +24,20 @@ Everything runs on your device. No cloud, no tracking, no backdoors.
 
 ## Download & install
 
-This repo is public — anyone can open the
-[Releases page](https://github.com/Sentinel-Architech/The-Remote-Viewer-Native/releases):
+Builds do not stand on GitHub — no binaries are posted to this
+repository. Each build is fed to TRVN's own update feed as it is
+made, and the app itself is the update road: an installed copy
+checks the feed and jumps straight to the newest build standing,
+with no stepping through versions.
 
-1. Open the latest release (v0.9.7, published Nov 17, 2026) and download
-   the APK: TRV-debug-v0.9.7.apk.
+1. New installs ride the QR card or a shared install link, which
+   serves the install file (TRVN.apk, about 51 MB) from the feed.
 2. Tap the downloaded file and install. If the app is already installed, it
    updates in place. If your phone asks, allow installs from your browser or
    Files app.
-3. Open "The Remote Viewer Network".
+3. Open "The Remote Viewer Network". The first run is the title,
+   the tutorial, the Terms, then registration with a TRVN email
+   and the verification ladder.
 
 No Play Store, no Google account, no terminal. Works on Android 5.0 and up —
 phones and tablets. Verified running in the field
@@ -45,20 +48,22 @@ on the shield on launch night, Oct 20, 2026.
 
 ## About this repository
 
-This is the download home of The Remote Viewer Network. It is public —
-the releases and this page are open to everyone. The source code lives
-in a separate repo, which stays private.
+This is the public home of The Remote Viewer Network. It is public —
+this page and the proof record are open to everyone. The builds
+themselves do not stand here; they ride the update feed. The source
+code lives in a separate repo, which stays private.
 
 Only what is already commonly known lives in public. The source repo
-stays private; this repo — made public on Nov 18, 2026 — carries the
-releases and this page. Download, install, and explore The Remote Viewer
+stays private; this repo — made public on Nov 18, 2026 — carries
+this page and the public record. Get the app by the QR card or a
+shared link, install it, and explore The Remote Viewer
 Network on your own device.
 
 ## Principles
 
 - **Native stack only.** No web wrappers, no corporate SDKs.
 - **Zero bloat, zero corporate, zero backdoors.** minimal dependencies.
-- **Public releases, not open source.** The LICENSE and
+- **Public record, not open source.** The LICENSE and
   NO-TRAINING-LICENSE.md in this repository govern use.
 - **Everything on-device.** Your data stays on your device.
 - **Encrypted per individual Remote Viewer** — design goal; profile
@@ -69,11 +74,27 @@ Network on your own device.
 
 ## Status
 
-Public. Current release: **v0.9.7**. Releases so far: v0.8.0 (v9),
-v0.9.1 (v11), v0.9.2 (v12), v0.9.6 (v16), v0.9.7.
+Public. Current build standing in the update feed: **0.9.116**
+(fed Dec 30, 2026; its full build gate ran green — 4,959 checks
+passed, none failed — and the feed was read back after feeding).
+Fed is not proven: 0.9.116 has not yet been judged on a device.
+
+Newest hardware-proven build: **0.9.115**, proven on the Shield
+and on the forge on Dec 30, 2026. **0.9.114** stands proven on
+the 6a on Dec 30, 2026.
 The app was first verified on real devices on launch night, Oct 20, 2026.
 
-Not yet real: on-device AI model, profile encryption, QR, optical air-gap,
+Real and proven: the My Card QR — proven Dec 28, 2026: the card
+draws clean, its consent toggles gate exactly what rides on it,
+and Share opens the share sheet with the card and the install
+link. QR install-over is proven on the 6a, Dec 28, 2026: scan,
+download, installed over the old build with no refusal. Not yet
+proven: a cold QR scan — an install by scanning the card on a
+phone that has never held TRVN. Every first install so far rode
+the shared link; that one scan is still owed, and is named here
+until it is done.
+
+Not yet real: on-device AI model, profile encryption, optical air-gap,
 native hardware bindings, and SQLite storage are still stubs. The Solana
 identity registry was deployed to devnet on Nov 17, 2026, but its
 devnet standing has **lapsed** — the program account was not found in
@@ -86,12 +107,12 @@ Mainnet is not deployed.
 
 ```mermaid
 flowchart LR
-  Src["The-Remote-Viewer-Native-Source (Rust code, private)"] -->|release workflow| Rel["The-Remote-Viewer-Native (APK releases, public)"]
+  Src["The-Remote-Viewer-Native-Source (Rust code, private)"] -->|builds, fed as made| Feed["TRVN update feed (install file and updates)"]
   Lib["The-Remote-Viewer-Library (documents, private)"] --> App["TRV app on the phone (local-first)"]
-  Rel --> App
-  Page["trv-page (public web page)"] --> Rel
+  Feed --> App
+  Page["trv-page (public web page)"] --> Feed
   App -. planned .-> Sol["Solana (identity registry; devnet only today)"]
-  Rel -. planned .-> IPFS["IPFS (pinned copies of releases and this page)"]
+  Feed -. planned .-> IPFS["IPFS (pinned copies of builds and this page)"]
 ```
 Solid lines exist today. Dotted lines are plans, not live yet. Details: `docs/DECENTRALIZATION.md` in The-Remote-Viewer-Native-Source.
 

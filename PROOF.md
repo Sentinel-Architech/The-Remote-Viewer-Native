@@ -1,6 +1,6 @@
 # Proof ledger — proven only
 
-Updated Dec 29, 2026 EST. A row stands here only on hardware
+Updated Dec 30, 2026 EST. A row stands here only on hardware
 evidence. Renders and host tests are not hardware proof.
 Pushed is not built; fed is not proven; staged is not proven.
 Nothing exclusive to the network is recorded here: nickname,
@@ -176,11 +176,65 @@ version, worked or failed, and date only.
   after photos were taken, the room still reads
   "No profile picture yet."
 
+- 0.9.114 on the Shield - proven Dec 30, 2026:
+  the in-app update installed over 0.9.113 and
+  the Update room heads TRV 0.9.114, its standing
+  sentence true of the running build. Percent,
+  size, and rate shown while it worked. New
+  fingerprint 5582-7BB9-3E70-F6A4-3A16-442F;
+  signer continuous.
+- Brain check on 0.9.114 - 11 of 13 lanes green,
+  Dec 30, 2026. Speaks answer and Hears free
+  words still failing - the same two lanes as
+  0.9.112 and 0.9.113. No regression; the two
+  voice lanes remain owed on the phone.
+- 0.9.115 on the Shield - proven Dec 30, 2026:
+  the Update room heads TRV 0.9.115, up to date
+  true of the running build; fingerprint
+  9252-7949-4559-A3BE-19A8-000B; signer
+  continuous. The first screen opens on the
+  full Sentinel Standard emblem and Home wears
+  the Standard's painting on the Portal disc -
+  proven as seen. Brain freshly checked: 11 of
+  13, the same two phone-side lanes failing.
+  COMM alive: 170 people home, 176 calls kept;
+  texts stand at 0, the permission not given
+  and stated plainly. The Vault stands locked
+  and honest; phone unlock is not yet armed.
+- Black Box link panel on 0.9.115 - proven in
+  its first form Dec 30, 2026: Black Box linked
+  and synced, connection live, board heard less
+  than a minute before, the board's clock set
+  from this phone with the board's own ack, and
+  a voice-note sync cycle running. A voice note
+  landing on the phone is not yet proven - the
+  check stood in flight in the frame. The
+  link's endurance is not proven.
+- Account standing - still not verified on the
+  device Dec 30, 2026 (Brain screen, 0.9.115):
+  email confirmation is not live yet. Unchanged
+  from the Dec 27 row above.
+- Founder GATEWAY - not standing on the Shield
+  Dec 30, 2026: no founder token has ever been
+  issued, so the GATEWAY and its inbox do not
+  open on this device. The import road stands
+  in the Device room. The ceremony is the road
+  in; it is not done.
+
 ## 6a
 
 - TRVN 0.9.76 installed and opened — proven.
 - Update page standing, up to date — proven.
-- Later builds on the 6a — not proven.
+- 0.9.114 on the 6a - proven Dec 30, 2026: a
+  direct jump from 0.9.107, the Update room
+  heads TRV 0.9.114 with up to date true of the
+  running build, percent and rate shown on the
+  road. Fingerprint the same as the Shield's
+  for this build; signer continuous. Brain
+  check 11 of 13 - the same two phone-side
+  lanes failing.
+- 0.9.115 and 0.9.116 on the 6a - not proven;
+  no judgment recorded.
 
 - QR install-over - proven Dec 28, 2026 on
   0.9.107: scan, download, installed over the old
@@ -214,8 +268,12 @@ version, worked or failed, and date only.
   device, not delivered. The gossip road it rides
   is ceremony-gated and fail-closed. Kept, not
   lost; delivery not proven. The founder road
-  built into 0.9.114 answers this; not proven on
-  hardware yet.
+  built into 0.9.114 answers this, and her device
+  opened a current build Dec 30, 2026 - she
+  reports TRVN moves faster on her phone - so
+  the adoption road stands open to her report.
+  Its landing in the founder inbox is not proven
+  on hardware yet.
 - The second Viewer exploring on the forge -
   proven as seen Dec 29, 2026: the Library
   reader in her hands, a declassified briefing
@@ -327,6 +385,60 @@ version, worked or failed, and date only.
   verified state it did not earn and sends the
   Viewer to the phone, where standing follows
   the profile.
+
+- 0.9.114 desktop update road - judged and
+  refused Dec 30, 2026: a progress bar only, no
+  percent, no rate, no time; and "Up to date
+  (0.9.114)" printed while the running window
+  still wore 0.9.113 and the download stood
+  mid-flight - the plain-sentence fault of
+  Dec 29 standing again. The owner closed the
+  app and declined the road. Second judgment
+  against the desktop update road.
+- 0.9.114 on the forge - proven Dec 30, 2026
+  by the landing, not by the road: the closed
+  download had completed its swap silently; the
+  disk reads back 0.9.114-desktop.1, and the
+  reopened window heads TRV 0.9.114 with its
+  standing sentence true of the window. Brain
+  check on the forge on 0.9.114: 13 of 13 lanes
+  green, the two lanes failing on the phone
+  among them.
+- Desktop fingerprint - answered Dec 30, 2026:
+  two quantities stood under one name. The
+  room's own number is the build fingerprint -
+  this version and its signer; on the desktop,
+  where no signer is read, the running file's
+  own hash stands in that place. The announced
+  number is the release fingerprint - the whole
+  update record, every front together. Both
+  recompute exact from the shipped files; no
+  value was wrong. The two labels are being
+  separated so the numbers stop reading as a
+  contradiction.
+- 0.9.115 on the forge - proven Dec 30, 2026:
+  the app relaunched into 0.9.115, its standing
+  sentence then true of the running window; the
+  Portal disc carries the new Standard painting;
+  the Brain room reads back its saved check at
+  13 of 13, its footnote naming the check as run
+  under 0.9.114. The download itself showed
+  percent, megabytes, and the true total - an
+  improvement over Dec 29 and Dec 30 morning.
+- Desktop update sentence - failing a third
+  time Dec 30, 2026: mid-download into 0.9.115,
+  "Up to date (0.9.115)" printed while the bar
+  stood near 30 percent, the cancel still live,
+  and the window still the 0.9.114 window. The
+  repair was never in this build; it stands owed
+  to the next package, carrying three hardware
+  judgments now.
+- Taskbar icon - proven Dec 30, 2026 on
+  0.9.115: the running app's taskbar button
+  wears the new medallion, legible at taskbar
+  size. The desktop shortcut still wears the
+  old key - a shortcut property, not the app's
+  own icon.
 
 ## Black Box
 
@@ -444,8 +556,54 @@ version, worked or failed, and date only.
   proven for that stand. Dark-stand drain about
   10 percent an hour; days of battery are not
   proven.
-- 0.9.108-board built and packaged Dec 29, 2026
-  - staged only, not flashed, not proven.
+- 0.9.108-board flashed plain from the forge
+  Dec 30, 2026 - every write hash-verified.
+  Proven as a flash.
+- 0.9.108 mask-pin remedy - failing on hardware
+  Dec 30, 2026: the pins planted 4 of 4 by the
+  log, and three faced boots died the same way
+  at the same drawing fault. The remedy as built
+  does not hold.
+- 0.9.108 death record - proven Dec 30, 2026:
+  the board filed its own coredump record and
+  the next boot decoded it, three deaths in a
+  row, each named in plain words - task, cause,
+  address, and stage.
+- 0.9.108 bounded stand - proven Dec 30, 2026:
+  after the third death the board rests in its
+  faceless dark stand - alive lines steady past
+  300 seconds, the radio up, button roads
+  answering, and the voice road alive inside the
+  stand: a memo was recorded by button press and
+  stored. The white flash at cold power-on
+  stands unchanged - failing.
+- 0.9.109-diag Run A (circle cache off) - the
+  cold-boot law named Dec 30, 2026: a cold
+  power-on boot answers touch and builds the
+  face; a warm reset leaves the touch chip
+  silent and the gate holds the face closed, by
+  its law. Across the faced lives of Dec 30 the
+  mask death did not come - an interim pass on
+  the crash question. The soak stands incomplete:
+  2 faced boots of the sheet's 5 to 10. Runs B
+  and C are not run.
+- Unplug - proven Dec 30, 2026: the board was
+  taken off the cable in hand and the faced boot
+  carried straight onto battery, no reset. The
+  power transition holds in that direction.
+- Battery drain, first faced measure - Dec 30,
+  2026: 94 percent at the unplug to 88 percent
+  28 minutes later, face lit and the link
+  working; the board's own estimate held near
+  3 hours 30 minutes left across every frame.
+  Days of battery are not proven.
+- Phone-to-board link - proven in its first
+  form Dec 30, 2026 (the Shield row above
+  carries the phone side): the board read
+  "Shield seen 0m ago" in the same minute. Both
+  directions stand live. A voice note landing
+  on the phone, delivery over the air, and the
+  link's endurance are not proven.
 
 ## Not proven
 
@@ -471,8 +629,24 @@ version, worked or failed, and date only.
 - Install by scanning the card QR - not proven;
   every install so far rode the shared link.
 - The key ceremony - not done. The Ask pins and
-  live gossip stand gated; the founder road for
-  bug reports is built into 0.9.114, not proven
-  on hardware.
-- 0.9.114 - its gate was still walking on
-  Dec 29, 2026. Nothing in it is proven.
+  live gossip stand gated. The issuer tool that
+  the ceremony runs stands built and proven end
+  to end on a throwaway key Dec 30, 2026 - birth,
+  receipt, token, and the gate opening on the
+  app's own checks, a wrong-device token refused.
+  The birth itself, by the founder's hands, is
+  not done.
+- The founder road for bug reports - built and
+  wired in 0.9.114 and carried since; delivery
+  of a live report to the founder device, with
+  the founder device's acknowledgment back, is
+  not proven on hardware.
+- 0.9.115 on the 6a and on the second phone -
+  not proven; no judgment recorded.
+- 0.9.116 - gate fully green on the build end
+  Dec 30, 2026 (4,959 host tests passed, 0
+  failed), packaged and fed the same night, read
+  back from the feed. Not proven on any device.
+  Its Founder counter stands armed and dark: it
+  speaks on a device only when a founder key
+  stands planted there, and none does yet.
