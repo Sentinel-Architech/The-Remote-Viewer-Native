@@ -222,6 +222,28 @@ version, worked or failed, and date only.
   open on this device. The import road stands
   in the Device room. The ceremony is the road
   in; it is not done.
+- 0.9.116 on the Shield - proven Dec 30, 2026:
+  the in-app update installed over 0.9.115 and
+  the Update room heads TRV 0.9.116, up to date
+  true of the running build. The phone's
+  download showing carried the honest figures
+  the desktop road dropped - percent,
+  megabytes, and rate over a true bar. Build
+  fingerprint 9A50-5F5C-EFC7-0D59-853D-CB95;
+  signer continuous.
+- Brain check on 0.9.116 - 11 of 13 lanes
+  green, checked Dec 30, 2026 at 11:18 PM
+  EST. Speaks answer and Hears free words
+  still failing - the same two lanes as
+  0.9.114 and 0.9.115. No regression; no
+  false green.
+- Simulations on 0.9.116 - running Dec 30,
+  2026: the brain journey stands with
+  teaching cards whose sources are named on
+  their faces (MedlinePlus; NINDS), answer
+  choices, and capture confirmations. The
+  owner's verdict on the sims that night:
+  "AWESOME so far."
 
 ## 6a
 
@@ -735,9 +757,10 @@ version, worked or failed, and date only.
 - 0.9.116 - gate fully green on the build end
   Dec 30, 2026 (4,959 host tests passed, 0
   failed), packaged and fed the same night, read
-  back from the feed. Proven on the forge
-  Dec 30, 2026 (the Forge rows above). The
-  Shield leg and the 6a leg are still owed.
+  back from the feed. Proven on the forge and
+  on the Shield Dec 30, 2026 (the Forge and
+  Shield rows above). The 6a leg is the only
+  one still owed.
   Its Founder counter stands armed and dark: it
   speaks on a device only when a founder key
   stands planted there, and none does yet.
