@@ -244,6 +244,23 @@ version, worked or failed, and date only.
   choices, and capture confirmations. The
   owner's verdict on the sims that night:
   "AWESOME so far."
+- Profile picture save on the Shield -
+  proven Dec 30, 2026 on 0.9.116: the full
+  road stands - camera, metadata cleaning
+  (EXIF and two chunks removed before
+  keeping), the redaction-split preview
+  ("You see: your picture. Other Remote
+  Viewers see: redacted."), save, and the
+  picture standing in the profile's avatar
+  circle, the button turned to CHANGE
+  PROFILE PICTURE. This closes the fault
+  that stood failing from Dec 28, 2026 and
+  again Dec 29, 2026.
+- Profile verification tier line - still
+  failing Dec 30, 2026 on 0.9.116: the line
+  renders broken across two lines ("Level /
+  architech"). The fault stands; it is not
+  closed.
 
 ## 6a
 
