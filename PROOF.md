@@ -319,6 +319,15 @@ version, worked or failed, and date only.
   proven as seen Dec 29, 2026: the Library
   reader in her hands, a declassified briefing
   handout open, page 2 of 99, her place shown.
+- Picture pick on the second phone - failing,
+  mechanism found Dec 30, 2026: the Creator
+  room's picture pick rides the founder-key
+  bridge, whose read cap is 64 KiB - a cap
+  sized for a 117-byte token. Every real
+  photo overflows it, is discarded, and is
+  reported to her as a cancel. The fix is
+  owed to the incoming package; the proof is
+  her picking a picture clean.
 
 ## Forge
 
