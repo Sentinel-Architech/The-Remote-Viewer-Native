@@ -441,6 +441,54 @@ version, worked or failed, and date only.
   size. The desktop shortcut still wears the
   old key - a shortcut property, not the app's
   own icon.
+- 0.9.116 on the forge - proven Dec 30, 2026:
+  the in-app update taken on the owner's own
+  call; after close-and-reopen the Update room
+  heads TRV 0.9.116 and "YOU'RE UP TO DATE"
+  stands true of the running window. Window
+  build fingerprint 9079-5355-14BF-925F-89C0-
+  6053; the announced release fingerprint
+  B03B-B7BA-C3A3-15DA-3FAA-0B16. The swap had
+  landed on disk before the old window closed
+  - the road underneath (download, swap,
+  reopen) worked end to end.
+- Brain check on the forge on 0.9.116: 13 of
+  13 lanes green, checked fresh Dec 30, 2026
+  at 11:11 PM EST under the running build
+  itself. The owed line stands on its face:
+  a trained native pack and free-form
+  reasoning.
+- Temperature ask on the forge - proven
+  Dec 30, 2026 on 0.9.116: the answer stood
+  with the outside temperature, its age, and
+  its source named - 28F, 52 min ago,
+  Youngstown-Warren Regional Airport,
+  National Weather Service.
+- Public profile save on the forge - proven
+  Dec 30, 2026 on 0.9.116: the handle and the
+  display name set, shown, saved, and read
+  back on this device; public fields 2 of 3,
+  the about line left off. The room's own
+  line: only the fields turned on are in it.
+- Desktop update showing - failing a fourth
+  time Dec 30, 2026, on the 0.9.116 road:
+  "Up to date (0.9.116)" printed while the
+  download still ran; the progress bar is a
+  wandering pulse block, not a measure of
+  anything; and no percent, no megabytes, no
+  rate, and no time stood on the page - the
+  figures the 0.9.115 road carried and this
+  road dropped. The Brain panel announced
+  the update completed while the download
+  stood in flight; the two surfaces disagreed
+  in the same minute. All of it is carried to
+  the incoming package.
+- Ask answer persistence - failing Dec 30,
+  2026 on the forge: the temperature answer
+  stood under Home's Brain line, then cleared
+  from the face on its own. Whether the
+  answer survives inside the Brain room was
+  not checked that night.
 
 ## Black Box
 
@@ -607,6 +655,45 @@ version, worked or failed, and date only.
   on the phone, delivery over the air, and the
   link's endurance are not proven.
 
+## GitHub
+
+- The insignia order - completed Dec 30,
+  2026: the account's profile picture is the
+  Founding Medallion, verified live on the
+  account; the profile bio rewritten and
+  standing live: "Founder of The Remote
+  Viewer Network — a sovereign, native
+  network with a universal door and a
+  guarded house. Built for We The People.
+  Never for sale."
+- Share images - set Dec 30, 2026 on both
+  public repositories, The-Remote-Viewer-
+  Native and TRVN-page: the Standard's
+  insignia stands in the share frame on
+  each. The private repositories carry no
+  share-image surface - checked on the page.
+- README banner and this ledger's header -
+  pushed Dec 30, 2026: the Desktop strike
+  heads the README; the Medallion heads
+  this ledger.
+- Repository renamed Dec 30, 2026: trv-page
+  is now TRVN-page. The old Pages address
+  answers 404; the new address -
+  https://sentinel-architech.github.io/
+  TRVN-page/ - answers 200. The profile's
+  website line and the public repository's
+  About website line both corrected to the
+  new address and verified.
+- Topics - set Dec 30, 2026 on
+  The-Remote-Viewer-Native, sixteen,
+  spelled clean: android, decentralized,
+  digital-sovereignty, free-speech,
+  local-first, mesh-network, peer-to-peer,
+  privacy, rust, sentinel, shield, sword,
+  the-gateway-process,
+  the-remote-viewer-network, the-sentinel,
+  trvn.
+
 ## Not proven
 
 - Digital ID camera capture — not proven; camera did not come up.
@@ -648,7 +735,9 @@ version, worked or failed, and date only.
 - 0.9.116 - gate fully green on the build end
   Dec 30, 2026 (4,959 host tests passed, 0
   failed), packaged and fed the same night, read
-  back from the feed. Not proven on any device.
+  back from the feed. Proven on the forge
+  Dec 30, 2026 (the Forge rows above). The
+  Shield leg and the 6a leg are still owed.
   Its Founder counter stands armed and dark: it
   speaks on a device only when a founder key
   stands planted there, and none does yet.
