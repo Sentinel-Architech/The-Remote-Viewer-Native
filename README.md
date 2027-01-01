@@ -13,7 +13,7 @@
 
 ### How to install (about a minute)
 
-1. Scan the QR card, or open a shared install link. A file (about 51 MB, roughly the size of a short video) will download from the update feed.
+1. Scan the QR card, or open a shared install link. A file (about 55 MB, roughly the size of a short video) will download from the update feed.
 2. Tap the downloaded file.
 3. Your phone may show a warning — that is normal for any app that does not come from a store. Tap **Install anyway**, or go to **Settings** and turn on **Allow from this source**, then tap the file again.
 4. Tap **Open**. The first run takes you through the title, the tutorial, and the Terms, then registration with a TRVN email. You are in.
@@ -35,7 +35,7 @@ checks the feed and jumps straight to the newest build standing,
 with no stepping through versions.
 
 1. New installs ride the QR card or a shared install link, which
-   serves the install file (TRVN.apk, about 51 MB) from the feed.
+   serves the install file (TRVN.apk, about 55 MB) from the feed.
 2. Tap the downloaded file and install. If the app is already installed, it
    updates in place. If your phone asks, allow installs from your browser or
    Files app.
@@ -78,14 +78,18 @@ Network on your own device.
 
 ## Status
 
-Public. Current build standing in the update feed: **0.9.116**
-(fed Dec 30, 2026; its full build gate ran green — 4,959 checks
+Public. Current build standing in the update feed: **0.9.120**
+(fed Jan 1, 2027; its full build gate ran green — 5,139 checks
 passed, none failed — and the feed was read back after feeding).
-Fed is not proven: 0.9.116 has not yet been judged on a device.
+Fed is not proven — a build's standing is earned on devices,
+never on the feed. This one has been judged on all three fronts.
 
-Newest hardware-proven build: **0.9.115**, proven on the Shield
-and on the forge on Dec 30, 2026. **0.9.114** stands proven on
-the 6a on Dec 30, 2026.
+Newest hardware-proven build: **0.9.120**, proven on the forge,
+the Shield, and the 6a on Jan 1, 2027, each by the app's own
+update road. **0.9.116** stands proven on the Shield and the
+forge (Dec 30, 2026) and on the 6a (Dec 31, 2026). **0.9.115**
+stands proven on the Shield and the forge (Dec 30, 2026), and
+**0.9.114** on the 6a (Dec 30, 2026).
 The app was first verified on real devices on launch night, Oct 20, 2026.
 
 Real and proven: the My Card QR — proven Dec 28, 2026: the card

@@ -2,7 +2,7 @@
 
 # Proof ledger — proven only
 
-Updated Dec 30, 2026 EST. A row stands here only on hardware
+Updated Jan 1, 2027 EST. A row stands here only on hardware
 evidence. Renders and host tests are not hardware proof.
 Pushed is not built; fed is not proven; staged is not proven.
 Nothing exclusive to the network is recorded here: nickname,
@@ -790,3 +790,135 @@ version, worked or failed, and date only.
   Its Founder counter stands armed and dark: it
   speaks on a device only when a founder key
   stands planted there, and none does yet.
+
+## Addendum — Dec 31, 2026 and Jan 1, 2027
+
+### Shield
+
+- 0.9.117 - proven on the Shield Dec 31, 2026;
+  judged on glass by the founder.
+- 0.9.118 - gate fully green on the build end
+  Dec 31, 2026 (5,051 host tests passed, 0
+  failed), packaged and fed the same day, read
+  back from the feed. Proven on the Shield
+  Dec 31, 2026 by the app's own update road
+  from 0.9.117; the device reads up to date.
+  The signer stands continuous since 0.9.105.
+- Share sheet - failing on 0.9.118, Dec 31,
+  2026: Share opens the system sheet showing a
+  solid blue square where the card image should
+  stand. A fix stands in the next package work;
+  not proven.
+- Digital ID - failing on 0.9.118, Dec 31,
+  2026: a properly framed capture was refused
+  as unreadable, and the guidance text on that
+  screen ends mid-sentence. A fix stands in the
+  next package work; not proven.
+- Drawing canvas - failing on 0.9.118, Dec 31,
+  2026: the system raised a not-responding
+  dialog while drawing. A fix stands in the
+  next package work; not proven.
+- Picture pick - proven Dec 31, 2026 on
+  0.9.117 on the tester's device that reported
+  its failure in December; the pick now lands.
+
+### Forge
+
+- The key ceremony - held Dec 31, 2026. This
+  row supersedes the ceremony row above: the
+  issuer was born by the founder's hands on the
+  forge, offline; the receipt was made and
+  verified by the issuer tool; the pin stands
+  inside 0.9.118 and is proven on the Shield.
+  Device tokens are not yet made; the Gateway
+  does not stand open.
+- Second copy of the founding seed - not
+  completed Jan 1, 2027: the copy road refused
+  at its last step and the seed stands in its
+  one place. The road around the refusal is
+  recorded on the build end; owed.
+
+### 6a
+
+- 0.9.116 - proven on the 6a Dec 31, 2026,
+  closing the leg owed above; the update ran
+  straight from 0.9.114.
+- 0.9.118 on the 6a - fed, not proven.
+
+### Black Box
+
+- 0.9.111-board - proven on hardware Dec 31,
+  2026: cold boot faced with the struck Eye;
+  the Shield link formed, and formed again
+  after a full power cycle - the cycle that
+  ended 0.9.110; BOOT-button wake proven; date,
+  time, temperature and battery agreed on both
+  sides of the link. Unbroken link endurance
+  is not proven.
+- 0.9.111-board - Jan 1, 2027: the board stood
+  an evening on one charge down to 1 percent,
+  every face honest (sleep, wake, marquee,
+  status), then took charge with about 1h15m
+  to full. A queued ask stood on its face
+  labeled queued with no Shield; nothing on
+  the board claims a delivery that did not
+  happen.
+- 0.9.112-board - built on the build end; not
+  proven on hardware. Its bench is owed.
+
+## Addendum — Jan 1, 2027, the day's hardware
+
+### Shield
+
+- 0.9.119 - gate fully green on the build end
+  Jan 1, 2027 (5,106 host tests passed, 0
+  failed), packaged and fed, read back from the
+  feed. Proven installed on the Shield Jan 1,
+  2027 by the app's own update road from 0.9.118;
+  the device reads up to date. Build fingerprint
+  7F2A-06EA-6C58-FBB5-AFAF-F534; the signer
+  stands continuous.
+- Share front - failing on 0.9.119, Jan 1, 2027:
+  the card's sharing choices, set by hand on
+  Dec 31, stood all off after the update, and
+  the share sheet opened on a solid black
+  square; the referral link did nothing. The
+  cause stands found on the build end - the
+  choices were never kept in a store - and the
+  correction rides 0.9.120.
+- Surfaces verdict - Jan 1, 2027: the founder
+  judged 0.9.119 on the Shield and saw no
+  difference; the build's changes stood inside
+  its rooms. The verdict stands as a failing
+  row.
+- 0.9.120 - gate fully green on the build end
+  Jan 1, 2027 (5,139 host tests passed, 0
+  failed), packaged and fed, read back from the
+  feed. Proven on the Shield Jan 1, 2027 by the
+  app's own update road; the device reads up to
+  date. Build fingerprint
+  7CE7-BED0-8D46-84F3-42DA-D699.
+
+### Forge
+
+- 0.9.120 desktop - proven on the forge Jan 1,
+  2027 by the app's own update road; the page
+  heads TRV 0.9.120 and reads up to date. Build
+  fingerprint 5D23-5E89-0609-6109-DE3F-3DC4.
+
+### 6a
+
+- 0.9.120 - proven on the 6a Jan 1, 2027 by the
+  app's own update road, jumping straight from
+  0.9.117 with no stepping through the builds
+  between. Build fingerprint
+  7CE7-BED0-8D46-84F3-42DA-D699, the same the
+  Shield carries.
+- Share self-census - Jan 1, 2027, on the 6a
+  under 0.9.120: the card picture did not stand
+  on this device; the build's own census refused
+  it, said so on the face, and nothing was
+  shared. The referral link shares as text and
+  works. The picture's on-device cause stands
+  unclosed on the build end; the census is its
+  judge until the cause is closed.
